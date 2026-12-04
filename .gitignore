@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+backend/.venv/
+.venv/
+
+# Local model and runtime caches
+models/
+model_cache/
+backend/model_cache/
+.cache/
+hf_cache/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Local configuration and editor files
+.env
+.env.*
+!.env.example
+.vscode/
+*.log
